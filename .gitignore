@@ -1,0 +1,7 @@
+﻿# MATLAB i Simulink
+*.asv
+*.autosave
+*.slxc
+slprj/
+*.mex*
+*.mat
