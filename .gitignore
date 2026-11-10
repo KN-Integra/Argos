@@ -1,0 +1,13 @@
+
+# MATLAB
+*.asv
+*.m~
+
+# Simulink generated files
+slprj/
+**/slprj/
+*.slxc
+*.autosave
+
+# MATLAB generated folders
+codegen/
