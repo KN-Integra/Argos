@@ -1,4 +1,5 @@
 
+
 function wizualizacja_nogi()
 
     %% PARAMETRY GEOMETRII
@@ -6,6 +7,7 @@ function wizualizacja_nogi()
     l0 = 0.08;
     l1 = 0.22;
     l2 = 0.22;
+
 
     %% OKNO
 

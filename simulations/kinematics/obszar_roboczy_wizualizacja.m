@@ -1,11 +1,10 @@
 
-clear; clc; close all;
 
 %% PARAMETRY NOGI
 
-l0 = 0.08;
-l1 = 0.22;
-l2 = 0.22;
+l0 = l_0;
+l1 = l_1;
+l2 = l_2;
 
 %% ZAKRESY KATOW
 
