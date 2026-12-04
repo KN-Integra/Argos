@@ -5,3 +5,15 @@
 slprj/
 *.mex*
 *.mat
+
+
+# Altium Designer
+*/History/
+*/__Previews/
+*/Project Logs for */
+*/Project Outputs for */
+*.PrjPcbStructure
+*.SchDocPreview
+*.PcbDocPreview
+*.ldb
+*.log
