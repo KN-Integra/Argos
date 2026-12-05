@@ -17,3 +17,18 @@ slprj/
 *.PcbDocPreview
 *.ldb
 *.log
+
+# ROS 2 / colcon
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# IDE / system
+.vscode/
+.DS_Store
+Thumbs.db
