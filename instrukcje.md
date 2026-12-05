@@ -237,12 +237,12 @@ The topic and service should be:
 
 ### Acceptance criteria
 
-- [ ]  Launch file starts all three nodes.
-- [ ]  Nodes start without errors.
-- [ ]  Namespace argument works.
-- [ ]  Topic name changes according to the namespace.
-- [ ]  Service name changes according to the namespace.
-- [ ]  Application can be started using one command.
+- [x]  Launch file starts all three nodes.
+- [x]  Nodes start without errors.
+- [x]  Namespace argument works.
+- [x]  Topic name changes according to the namespace.
+- [x]  Service name changes according to the namespace.
+- [x]  Application can be started using one command.
 
 ---
 
