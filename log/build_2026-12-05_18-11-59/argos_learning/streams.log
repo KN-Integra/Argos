@@ -1,0 +1,27 @@
+[0.463s] Invoking command in '/home/lukas/argos_ws/src/argos_learning': PYTHONPATH=/home/lukas/argos_ws/build/argos_learning/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lukas/argos_ws/install/argos_learning/lib/python3.14/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/argos_learning build --build-base /home/lukas/argos_ws/build/argos_learning/build install --record /home/lukas/argos_ws/build/argos_learning/install.log --install-scripts $base/lib/argos_learning --single-version-externally-managed install_data
+[0.550s] /usr/lib/python3/dist-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'robot_status_publisher'
+[0.550s]   warnings.warn(msg)
+[0.595s] running egg_info
+[0.602s] writing ../../build/argos_learning/argos_learning.egg-info/PKG-INFO
+[0.603s] writing dependency_links to ../../build/argos_learning/argos_learning.egg-info/dependency_links.txt
+[0.603s] writing requirements to ../../build/argos_learning/argos_learning.egg-info/requires.txt
+[0.603s] writing top-level names to ../../build/argos_learning/argos_learning.egg-info/top_level.txt
+[0.620s] reading manifest file '../../build/argos_learning/argos_learning.egg-info/SOURCES.txt'
+[0.621s] writing manifest file '../../build/argos_learning/argos_learning.egg-info/SOURCES.txt'
+[0.621s] running build
+[0.621s] running build_py
+[0.621s] copying argos_learning/__init__.py -> /home/lukas/argos_ws/build/argos_learning/build/lib/argos_learning
+[0.621s] copying argos_learning/robot_status_subscriber.py -> /home/lukas/argos_ws/build/argos_learning/build/lib/argos_learning
+[0.621s] copying argos_learning/robot_status_publisher.py -> /home/lukas/argos_ws/build/argos_learning/build/lib/argos_learning
+[0.622s] copying argos_learning/py.typed -> /home/lukas/argos_ws/build/argos_learning/build/lib/argos_learning
+[0.622s] running install
+[0.624s] running install_lib
+[0.632s] running install_data
+[0.632s] copying resource/argos_learning -> /home/lukas/argos_ws/install/argos_learning/share/ament_index/resource_index/packages
+[0.633s] copying package.xml -> /home/lukas/argos_ws/install/argos_learning/share/argos_learning
+[0.633s] running install_egg_info
+[0.640s] removing '/home/lukas/argos_ws/install/argos_learning/lib/python3.14/site-packages/argos_learning-0.0.0-py3.14.egg-info' (and everything under it)
+[0.640s] Copying ../../build/argos_learning/argos_learning.egg-info to /home/lukas/argos_ws/install/argos_learning/lib/python3.14/site-packages/argos_learning-0.0.0-py3.14.egg-info
+[0.641s] running install_scripts
+[0.682s] writing list of installed files to '/home/lukas/argos_ws/build/argos_learning/install.log'
+[0.697s] Invoked command in '/home/lukas/argos_ws/src/argos_learning' returned '0': PYTHONPATH=/home/lukas/argos_ws/build/argos_learning/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lukas/argos_ws/install/argos_learning/lib/python3.14/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/argos_learning build --build-base /home/lukas/argos_ws/build/argos_learning/build install --record /home/lukas/argos_ws/build/argos_learning/install.log --install-scripts $base/lib/argos_learning --single-version-externally-managed install_data

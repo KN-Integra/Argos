@@ -1,0 +1,3 @@
+[console_scripts]
+robot_status_publisher = argos_learning.robot_status_publisher:main
+robot_status_subscriber = argos_learning.robot_status_subscriber:main

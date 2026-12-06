@@ -1,0 +1,6 @@
+source;share/argos_learning/hook/pythonpath.ps1
+source;share/argos_learning/hook/pythonpath.dsv
+source;share/argos_learning/hook/pythonpath.sh
+source;share/argos_learning/hook/ament_prefix_path.ps1
+source;share/argos_learning/hook/ament_prefix_path.dsv
+source;share/argos_learning/hook/ament_prefix_path.sh
