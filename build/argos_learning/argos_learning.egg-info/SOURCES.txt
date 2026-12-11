@@ -10,6 +10,8 @@ setup.py
 ../../build/argos_learning/argos_learning.egg-info/zip-safe
 argos_learning/__init__.py
 argos_learning/py.typed
+argos_learning/robot_enable_client.py
+argos_learning/robot_enable_server.py
 argos_learning/robot_status_publisher.py
 argos_learning/robot_status_subscriber.py
 resource/argos_learning

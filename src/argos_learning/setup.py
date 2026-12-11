@@ -26,7 +26,9 @@ setup(
     entry_points={
         'console_scripts': [
             "robot_status_publisher = argos_learning.robot_status_publisher:main",
-            "robot_status_subscriber = argos_learning.robot_status_subscriber:main"
+            "robot_status_subscriber = argos_learning.robot_status_subscriber:main",
+            "robot_enable_server = argos_learning.robot_enable_server:main",
+            "robot_enable_client = argos_learning.robot_enable_client:main"
         ],
     },
     

@@ -1,0 +1,41 @@
+running egg_info
+creating ../../build/argos_learning/argos_learning.egg-info
+writing ../../build/argos_learning/argos_learning.egg-info/PKG-INFO
+writing dependency_links to ../../build/argos_learning/argos_learning.egg-info/dependency_links.txt
+writing entry points to ../../build/argos_learning/argos_learning.egg-info/entry_points.txt
+writing requirements to ../../build/argos_learning/argos_learning.egg-info/requires.txt
+writing top-level names to ../../build/argos_learning/argos_learning.egg-info/top_level.txt
+writing manifest file '../../build/argos_learning/argos_learning.egg-info/SOURCES.txt'
+reading manifest file '../../build/argos_learning/argos_learning.egg-info/SOURCES.txt'
+writing manifest file '../../build/argos_learning/argos_learning.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/lukas/argos_ws/build/argos_learning/build/lib/argos_learning
+copying argos_learning/__init__.py -> /home/lukas/argos_ws/build/argos_learning/build/lib/argos_learning
+copying argos_learning/robot_enable_server.py -> /home/lukas/argos_ws/build/argos_learning/build/lib/argos_learning
+copying argos_learning/robot_status_subscriber.py -> /home/lukas/argos_ws/build/argos_learning/build/lib/argos_learning
+copying argos_learning/robot_status_publisher.py -> /home/lukas/argos_ws/build/argos_learning/build/lib/argos_learning
+copying argos_learning/py.typed -> /home/lukas/argos_ws/build/argos_learning/build/lib/argos_learning
+running install
+running install_lib
+creating /home/lukas/argos_ws/install/argos_learning/lib/python3.14/site-packages/argos_learning
+copying /home/lukas/argos_ws/build/argos_learning/build/lib/argos_learning/__init__.py -> /home/lukas/argos_ws/install/argos_learning/lib/python3.14/site-packages/argos_learning
+copying /home/lukas/argos_ws/build/argos_learning/build/lib/argos_learning/robot_enable_server.py -> /home/lukas/argos_ws/install/argos_learning/lib/python3.14/site-packages/argos_learning
+copying /home/lukas/argos_ws/build/argos_learning/build/lib/argos_learning/robot_status_subscriber.py -> /home/lukas/argos_ws/install/argos_learning/lib/python3.14/site-packages/argos_learning
+copying /home/lukas/argos_ws/build/argos_learning/build/lib/argos_learning/py.typed -> /home/lukas/argos_ws/install/argos_learning/lib/python3.14/site-packages/argos_learning
+copying /home/lukas/argos_ws/build/argos_learning/build/lib/argos_learning/robot_status_publisher.py -> /home/lukas/argos_ws/install/argos_learning/lib/python3.14/site-packages/argos_learning
+byte-compiling /home/lukas/argos_ws/install/argos_learning/lib/python3.14/site-packages/argos_learning/__init__.py to __init__.cpython-314.pyc
+byte-compiling /home/lukas/argos_ws/install/argos_learning/lib/python3.14/site-packages/argos_learning/robot_enable_server.py to robot_enable_server.cpython-314.pyc
+byte-compiling /home/lukas/argos_ws/install/argos_learning/lib/python3.14/site-packages/argos_learning/robot_status_subscriber.py to robot_status_subscriber.cpython-314.pyc
+byte-compiling /home/lukas/argos_ws/install/argos_learning/lib/python3.14/site-packages/argos_learning/robot_status_publisher.py to robot_status_publisher.cpython-314.pyc
+running install_data
+creating /home/lukas/argos_ws/install/argos_learning/share/ament_index/resource_index/packages
+copying resource/argos_learning -> /home/lukas/argos_ws/install/argos_learning/share/ament_index/resource_index/packages
+copying package.xml -> /home/lukas/argos_ws/install/argos_learning/share/argos_learning
+running install_egg_info
+Copying ../../build/argos_learning/argos_learning.egg-info to /home/lukas/argos_ws/install/argos_learning/lib/python3.14/site-packages/argos_learning-0.0.0-py3.14.egg-info
+running install_scripts
+Installing robot_enable_server script to /home/lukas/argos_ws/install/argos_learning/lib/argos_learning
+Installing robot_status_publisher script to /home/lukas/argos_ws/install/argos_learning/lib/argos_learning
+Installing robot_status_subscriber script to /home/lukas/argos_ws/install/argos_learning/lib/argos_learning
+writing list of installed files to '/home/lukas/argos_ws/build/argos_learning/install.log'
