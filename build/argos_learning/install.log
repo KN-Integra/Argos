@@ -11,6 +11,7 @@
 /home/lukas/argos_ws/install/argos_learning/lib/python3.14/site-packages/argos_learning/__pycache__/robot_enable_client.cpython-314.pyc
 /home/lukas/argos_ws/install/argos_learning/share/ament_index/resource_index/packages/argos_learning
 /home/lukas/argos_ws/install/argos_learning/share/argos_learning/package.xml
+/home/lukas/argos_ws/install/argos_learning/share/argos_learning/launch/robot_bringup.launch.py
 /home/lukas/argos_ws/install/argos_learning/lib/python3.14/site-packages/argos_learning-0.0.0-py3.14.egg-info/SOURCES.txt
 /home/lukas/argos_ws/install/argos_learning/lib/python3.14/site-packages/argos_learning-0.0.0-py3.14.egg-info/PKG-INFO
 /home/lukas/argos_ws/install/argos_learning/lib/python3.14/site-packages/argos_learning-0.0.0-py3.14.egg-info/entry_points.txt
