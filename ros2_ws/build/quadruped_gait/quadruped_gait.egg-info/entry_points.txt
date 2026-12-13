@@ -1,0 +1,3 @@
+[console_scripts]
+gait_controller = quadruped_gait.gait_controller:main
+

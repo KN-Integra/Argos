@@ -1,0 +1,30 @@
+[1.017s] Invoking command in '/home/malex/Desktop/robotics/quadruped-robot-starter/ros2_ws/build/quadruped_gait': PYTHONPATH=/home/malex/Desktop/robotics/quadruped-robot-starter/ros2_ws/build/quadruped_gait/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/malex/Desktop/robotics/quadruped-robot-starter/ros2_ws/install/quadruped_gait/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/malex/Desktop/robotics/quadruped-robot-starter/ros2_ws/build/quadruped_gait/build --no-deps symlink_data
+[1.208s] running develop
+[1.319s] running egg_info
+[1.320s] creating quadruped_gait.egg-info
+[1.320s] writing quadruped_gait.egg-info/PKG-INFO
+[1.320s] writing dependency_links to quadruped_gait.egg-info/dependency_links.txt
+[1.321s] writing entry points to quadruped_gait.egg-info/entry_points.txt
+[1.321s] writing requirements to quadruped_gait.egg-info/requires.txt
+[1.321s] writing top-level names to quadruped_gait.egg-info/top_level.txt
+[1.321s] writing manifest file 'quadruped_gait.egg-info/SOURCES.txt'
+[1.321s] reading manifest file 'quadruped_gait.egg-info/SOURCES.txt'
+[1.321s] writing manifest file 'quadruped_gait.egg-info/SOURCES.txt'
+[1.324s] running build_ext
+[1.324s] Creating /home/malex/Desktop/robotics/quadruped-robot-starter/ros2_ws/install/quadruped_gait/lib/python3.10/site-packages/quadruped-gait.egg-link (link to .)
+[1.324s] Installing gait_controller script to /home/malex/Desktop/robotics/quadruped-robot-starter/ros2_ws/install/quadruped_gait/lib/quadruped_gait
+[1.324s] 
+[1.324s] Installed /home/malex/Desktop/robotics/quadruped-robot-starter/ros2_ws/build/quadruped_gait
+[1.324s] running symlink_data
+[1.324s] creating /home/malex/Desktop/robotics/quadruped-robot-starter/ros2_ws/install/quadruped_gait/share
+[1.324s] creating /home/malex/Desktop/robotics/quadruped-robot-starter/ros2_ws/install/quadruped_gait/share/ament_index
+[1.324s] creating /home/malex/Desktop/robotics/quadruped-robot-starter/ros2_ws/install/quadruped_gait/share/ament_index/resource_index
+[1.324s] creating /home/malex/Desktop/robotics/quadruped-robot-starter/ros2_ws/install/quadruped_gait/share/ament_index/resource_index/packages
+[1.324s] symbolically linking /home/malex/Desktop/robotics/quadruped-robot-starter/ros2_ws/build/quadruped_gait/resource/quadruped_gait -> /home/malex/Desktop/robotics/quadruped-robot-starter/ros2_ws/install/quadruped_gait/share/ament_index/resource_index/packages
+[1.324s] creating /home/malex/Desktop/robotics/quadruped-robot-starter/ros2_ws/install/quadruped_gait/share/quadruped_gait
+[1.324s] symbolically linking /home/malex/Desktop/robotics/quadruped-robot-starter/ros2_ws/build/quadruped_gait/package.xml -> /home/malex/Desktop/robotics/quadruped-robot-starter/ros2_ws/install/quadruped_gait/share/quadruped_gait
+[1.326s] creating /home/malex/Desktop/robotics/quadruped-robot-starter/ros2_ws/install/quadruped_gait/share/quadruped_gait/launch
+[1.326s] symbolically linking /home/malex/Desktop/robotics/quadruped-robot-starter/ros2_ws/build/quadruped_gait/launch/sim.launch.py -> /home/malex/Desktop/robotics/quadruped-robot-starter/ros2_ws/install/quadruped_gait/share/quadruped_gait/launch
+[1.326s] creating /home/malex/Desktop/robotics/quadruped-robot-starter/ros2_ws/install/quadruped_gait/share/quadruped_gait/worlds
+[1.326s] symbolically linking /home/malex/Desktop/robotics/quadruped-robot-starter/ros2_ws/build/quadruped_gait/worlds/quadruped.sdf -> /home/malex/Desktop/robotics/quadruped-robot-starter/ros2_ws/install/quadruped_gait/share/quadruped_gait/worlds
+[1.346s] Invoked command in '/home/malex/Desktop/robotics/quadruped-robot-starter/ros2_ws/build/quadruped_gait' returned '0': PYTHONPATH=/home/malex/Desktop/robotics/quadruped-robot-starter/ros2_ws/build/quadruped_gait/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/malex/Desktop/robotics/quadruped-robot-starter/ros2_ws/install/quadruped_gait/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/malex/Desktop/robotics/quadruped-robot-starter/ros2_ws/build/quadruped_gait/build --no-deps symlink_data
