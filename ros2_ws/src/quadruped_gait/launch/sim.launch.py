@@ -20,7 +20,10 @@ JOINTS = (
 def generate_launch_description():
     ros_gz_sim_share = get_package_share_directory("ros_gz_sim")
     package_share = get_package_share_directory("quadruped_gait")
-    world = os.path.join(package_share, "worlds", "quadruped.sdf")
+    world = os.path.join(package_share, "worlds", "quadruped_world.sdf")
+    urdf_path = os.path.join(package_share, "urdf", "quadruped_description.urdf")
+    with open(urdf_path, "r") as urdf_file:
+        robot_description = urdf_file.read()
     headless = LaunchConfiguration("headless")
 
     gazebo_gui = IncludeLaunchDescription(
@@ -37,7 +40,24 @@ def generate_launch_description():
         launch_arguments={"gz_args": f"-s -r {world}"}.items(),
         condition=IfCondition(headless),
     )
-
+    robot_state_publisher = Node(
+        package ="robot_state_publisher",
+        executable = "robot_state_publisher",
+        parameters = [
+            {"robot_description": robot_description},
+            {"use_sim_time" : True},],
+        output = "screen",
+    )
+    spawn_robot = Node(
+        package = "ros_gz_sim",
+        executable = "create",
+        arguments = [
+            "-topic", "robot_description",
+            "-name", "quadruped",
+            "-z", "0.51",
+        ],
+        output = "screen",
+    )
     bridge = Node(
         package="ros_gz_bridge",
         executable="parameter_bridge",
@@ -67,6 +87,8 @@ def generate_launch_description():
         ),
         gazebo_gui,
         gazebo_headless,
+        robot_state_publisher,
+        spawn_robot,
         bridge,
         controller,
     ])

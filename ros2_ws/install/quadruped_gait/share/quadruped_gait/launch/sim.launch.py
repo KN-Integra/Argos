@@ -1,1 +1,0 @@
-/home/malex/Desktop/robotics/quadruped-robot-starter/ros2_ws/build/quadruped_gait/launch/sim.launch.py
