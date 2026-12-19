@@ -25,6 +25,10 @@ setup(
             glob("worlds/*.sdf"),
         ),
         (
+            os.path.join("share", package_name, "urdf"),
+            glob("urdf/*.urdf"),
+        ),
+        (
             os.path.join("share", package_name, "hook"),
             glob("hook/*.dsv"),
         ),
