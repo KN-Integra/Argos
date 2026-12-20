@@ -42,6 +42,8 @@ setup(
     entry_points={
         "console_scripts": [
             "gait_controller = quadruped_gait.gait_controller:main",
+            "stand_pose = quadruped_gait.stand_pose:main",
+            "joint_test = quadruped_gait.joint_test:main",
         ],
     },
 )

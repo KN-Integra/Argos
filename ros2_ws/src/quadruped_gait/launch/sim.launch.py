@@ -16,6 +16,9 @@ JOINTS = (
     "RR_hip_joint", "RR_thigh_joint", "RR_calf_joint",
 )
 
+# Gazebo JointStatePublisher default topic: /world/<world>/model/<model>/joint_state
+GZ_JOINT_STATE_TOPIC = "/world/quadruped_world/model/quadruped/joint_state"
+
 
 def generate_launch_description():
     ros_gz_sim_share = get_package_share_directory("ros_gz_sim")
@@ -25,6 +28,7 @@ def generate_launch_description():
     with open(urdf_path, "r") as urdf_file:
         robot_description = urdf_file.read()
     headless = LaunchConfiguration("headless")
+    use_controller = LaunchConfiguration("use_controller")
 
     gazebo_gui = IncludeLaunchDescription(
         PythonLaunchDescriptionSource(
@@ -41,33 +45,38 @@ def generate_launch_description():
         condition=IfCondition(headless),
     )
     robot_state_publisher = Node(
-        package ="robot_state_publisher",
-        executable = "robot_state_publisher",
-        parameters = [
+        package="robot_state_publisher",
+        executable="robot_state_publisher",
+        parameters=[
             {"robot_description": robot_description},
-            {"use_sim_time" : True},],
-        output = "screen",
+            {"use_sim_time": True},
+        ],
+        output="screen",
     )
     spawn_robot = Node(
-        package = "ros_gz_sim",
-        executable = "create",
-        arguments = [
+        package="ros_gz_sim",
+        executable="create",
+        arguments=[
             "-topic", "robot_description",
             "-name", "quadruped",
             "-z", "0.51",
         ],
-        output = "screen",
+        output="screen",
     )
     bridge = Node(
         package="ros_gz_bridge",
         executable="parameter_bridge",
         arguments=[
             "/clock@rosgraph_msgs/msg/Clock[gz.msgs.Clock",
+            # joint feedback: Gazebo -> ROS
+            f"{GZ_JOINT_STATE_TOPIC}@sensor_msgs/msg/JointState[gz.msgs.Model",
+            # joint commands: ROS -> Gazebo
             *[
                 f"/quadruped/cmd/{joint}@std_msgs/msg/Float64]gz.msgs.Double"
                 for joint in JOINTS
             ],
         ],
+        remappings=[(GZ_JOINT_STATE_TOPIC, "/joint_states")],
         parameters=[{"use_sim_time": True}],
         output="screen",
     )
@@ -77,6 +86,7 @@ def generate_launch_description():
         executable="gait_controller",
         parameters=[{"use_sim_time": True}],
         output="screen",
+        condition=IfCondition(use_controller),
     )
 
     return LaunchDescription([
@@ -84,6 +94,11 @@ def generate_launch_description():
             "headless",
             default_value="false",
             description="Run Gazebo without its GUI.",
+        ),
+        DeclareLaunchArgument(
+            "use_controller",
+            default_value="true",
+            description="Start the gait controller.",
         ),
         gazebo_gui,
         gazebo_headless,

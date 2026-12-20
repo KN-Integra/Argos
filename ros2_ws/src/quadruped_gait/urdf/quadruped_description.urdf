@@ -127,7 +127,7 @@
     <parent link="FL_thigh_link"/>
     <child link="FL_calf_link"/>
     <axis xyz="0 1 0"/>
-    <limit lower="-2.7" upper="-0.3" effort="80" velocity="8"/>
+    <limit lower="-2.7" upper="0.0" effort="80" velocity="8"/>
   </joint>
 
   <!-- Front Right leg -->
@@ -223,7 +223,7 @@
     <parent link="FR_thigh_link"/>
     <child link="FR_calf_link"/>
     <axis xyz="0 1 0"/>
-    <limit lower="-2.7" upper="-0.3" effort="80" velocity="8"/>
+    <limit lower="-2.7" upper="0.0" effort="80" velocity="8"/>
   </joint>
 
   <!-- Rear Left leg -->
@@ -319,7 +319,7 @@
     <parent link="RL_thigh_link"/>
     <child link="RL_calf_link"/>
     <axis xyz="0 1 0"/>
-    <limit lower="-2.7" upper="-0.3" effort="80" velocity="8"/>
+    <limit lower="-2.7" upper="0.0" effort="80" velocity="8"/>
   </joint>
 
   <!-- Rear Right leg -->
@@ -415,11 +415,13 @@
     <parent link="RR_thigh_link"/>
     <child link="RR_calf_link"/>
     <axis xyz="0 1 0"/>
-    <limit lower="-2.7" upper="-0.3" effort="80" velocity="8"/>
+    <limit lower="-2.7" upper="0.0" effort="80" velocity="8"/>
   </joint>
 
   <gazebo>
     <self_collide>false</self_collide>
+
+    <plugin filename="gz-sim-joint-state-publisher-system" name="gz::sim::systems::JointStatePublisher"/>
 
     <plugin filename="gz-sim-joint-position-controller-system" name="gz::sim::systems::JointPositionController">
       <joint_name>FL_hip_joint</joint_name>
